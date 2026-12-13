@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./profile.svg" alt="DevNidhogg — Software Engineering" width="100%" />
+  <img src="./profile.svg" alt="Miguel Matos — Software Engineering, Java and Backend" width="100%" />
 </p>
