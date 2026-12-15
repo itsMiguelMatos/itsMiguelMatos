@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./profile.svg" alt="Miguel Matos — Software Engineering, Java and Backend" width="100%" />
+  <img src="./assets/profile.gif" alt="Miguel Matos | Java, backend and distributed systems" width="100%" />
 </p>
